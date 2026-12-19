@@ -20,7 +20,9 @@ p, h1, h2, h3, h4, h5 { margin: 0; }
 .skip-link:focus { top: 12px; }
 .site-header { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 26px 0; border-bottom: 1px solid var(--line); }
 .wordmark { display: flex; align-items: center; gap: 12px; font-weight: 600; font-size: 15px; }
-.monogram { display: grid; place-items: center; width: 38px; height: 38px; background: var(--accent); color: var(--bg); border-radius: 11px; font-size: 20px; letter-spacing: -1.5px; font-weight: 700; }
+.monogram { display: grid; place-items: center; width: 38px; height: 38px; flex: 0 0 auto; background: var(--accent); color: var(--bg); border-radius: 11px; }
+.monogram-icon { width: 25px; height: 25px; fill: currentColor; }
+.monogram-icon path { fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
 nav { display: flex; gap: 30px; color: var(--muted); font-size: 13px; }
 nav a { padding-block: 8px; }
 .eyebrow { color: var(--accent); font-size: 11px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
